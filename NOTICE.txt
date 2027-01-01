@@ -1,3 +1,10 @@
+Rsblock
+Copyright (c) 2027 ZIT Studio
+
+Licensed under the Apache License, Version 2.0 (LICENSE.txt).
+
+Rsblock is derived from RSCode, whose notice and third-party attributions are retained below.
+
 RSCode
 Copyright (c) 2026 - present Artur Rok
 
